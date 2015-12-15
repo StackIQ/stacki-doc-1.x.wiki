@@ -17,7 +17,7 @@
 * Examples of Stacki Customization
   * [Installing Mesos/Marathon/Zookeeper using Attributes](Mesos-Marathon-Zookeeper)
 * Reference
-  * [Command Line](Command-Line-Reference) 
-  * [Wire Reference](1.x-Wire-Reference)
+  * [Command Line](1.x-Command-Line-Reference) 
+  * [Wire Reference](Wire-Reference)
 * Developer
   * [Building From Source](Building-From-Source)
